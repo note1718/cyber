@@ -1,0 +1,4 @@
+baseURL = 'https://note1718.github.io/cyber/'
+locale = 'ko-kr'
+title = 'Cybersecurity notes'
+theme ='PaperMod'
